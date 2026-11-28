@@ -1,0 +1,16 @@
+[project]
+name = "tp3-rag-multimodal-agentique"
+version = "0.1.0"
+description = "TP3 de recherche PDF multimodale avec OpenCLIP, FAISS et LangGraph"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "faiss-cpu>=1.10,<2",
+    "httpx[socks]>=0.27,<1",
+    "langchain-ollama>=1,<2",
+    "langgraph>=1,<2",
+    "numpy>=1.26,<3",
+    "open-clip-torch>=2.32,<4",
+    "pillow>=10,<14",
+    "pymupdf>=1.24.10,<2",
+    "torch>=2.6,<3",
+]
